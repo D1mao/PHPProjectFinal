@@ -13,6 +13,7 @@ use App\Service\RoomService;
 use Symfony\Component\Validator\Validator\ValidatorInterface;
 use Symfony\Component\Serializer\SerializerInterface;
 
+//ещё для теста
 #[IsGranted('ROLE_ADMIN')]
 #[Route('/api/admin')]
 class AdminController extends AbstractController
